@@ -1,0 +1,15 @@
+{
+  "ticker": "QQQ",
+  "start_date": "2016-04-22",
+  "end_date": "2026-04-22",
+  "initial_capital": 5000,
+  "annual_addition": 500,
+  "strategy": {
+    "ema_period": 20,
+    "sma_period": 50,
+    "risk_reward_ratio": 2.0,
+    "risk_per_trade_pct": 0.02,
+    "volume_ma_period": 20,
+    "pullback_tolerance": 0.005
+  }
+}
